@@ -1,0 +1,12 @@
+# Required for all labs
+numpy>=1.26
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3
+
+# Optional: faster autograd training (commented blocks at the end of each script)
+# torch>=2.0
+# tensorflow>=2.15
+
+# For interactive notebooks
+# jupyterlab>=4.0
